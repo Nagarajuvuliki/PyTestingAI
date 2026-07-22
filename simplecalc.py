@@ -9,6 +9,8 @@ def multiply(a, b):
 
 def divide(a, b):
     # BUG: There is no error handling for division by zero here!
+    if b==0:
+        return "Error: Cannot divide by zero"
     return a / b
 
 if __name__ == "__main__":
